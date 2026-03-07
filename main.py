@@ -42,7 +42,7 @@ while running:
             center = pygame.Vector2(player.rect.center)
             pos = pygame.Vector2(pygame.mouse.get_pos())
             image = pygame.Surface([6, 6])
-            image.fill("grey")
+            image.fill("orange")
             bullet = MovingSprite(image, center, 7.5, pos - center)
             bullets.append(bullet)
 
@@ -55,9 +55,9 @@ while running:
     # Отрисовка
     for bullet in bullets:
         bullet.render()
-    surface.fill("white")
-    player.render()
-    window.flip()
+        surface.fill("white")
+        player.render()
+        window.flip()
 
     clock.tick(MAX_FPS)
 
